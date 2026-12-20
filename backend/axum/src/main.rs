@@ -1,6 +1,6 @@
 use axum::{
     extract::State,
-    http::Uri,
+    http::{HeaderMap, Uri},
     response::{IntoResponse, Response},
     routing::get,
     Json, Router,
@@ -59,8 +59,8 @@ fn socket_path(
     Ok(path)
 }
 
-async fn static_file(State(state): State<AppState>, uri: Uri) -> Response {
-    nas_app_core::serve_static(&state.ui_dir, uri.path()).await
+async fn static_file(State(state): State<AppState>, uri: Uri, headers: HeaderMap) -> Response {
+    nas_app_core::serve_static(&state.ui_dir, uri.path(), &headers).await
 }
 
 async fn run(

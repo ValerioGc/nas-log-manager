@@ -29,7 +29,7 @@ const ICONS: Record<Level, string> = { error, warning };
       <div class="card_heading">
         <div>
           <h2>{{ text(selectedEntry).title }}</h2>
-          <p class="detail_message">{{ text(selectedEntry).message }}</p>
+          <p class="detail_message nas_selectable">{{ text(selectedEntry).message }}</p>
           <small v-if="props.log">
             {{
               format(t.fromFile, {
@@ -84,7 +84,7 @@ const ICONS: Record<Level, string> = { error, warning };
               <span class="entry_title">
                 {{ text(entry).title }}
               </span>
-              <small>
+              <small class="nas_selectable">
                 {{ text(entry).message }}
               </small>
             </td>
