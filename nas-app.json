@@ -3,7 +3,7 @@
   "app": {
     "id": "nas-log-manager",
     "name": "System Log Manager",
-    "version": "0.9.4",
+    "version": "0.9.5",
     "icon": "icon.svg",
     "category": "system",
     "system": true
