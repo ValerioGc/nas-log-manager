@@ -11,7 +11,6 @@ export interface OriginOption {
   label: string;
 }
 
-/** Launcher notification as returned by the diagnostics request */
 export interface Entry {
   id: string;
   title: string;
@@ -24,12 +23,10 @@ export interface Entry {
   log?: string | null;
 }
 
-/** Notification kept by the viewer, only warnings and errors */
 export interface Diagnostic extends Entry {
   tone: Level;
 }
 
-/** Notification text localized by the launcher shell */
 export interface Described {
   id: string;
   title: string;
@@ -37,7 +34,6 @@ export interface Described {
   source: string;
 }
 
-/** Diagnostic log file linked to a notification */
 export interface EntryLog {
   kind: 'file';
   origin: string;
