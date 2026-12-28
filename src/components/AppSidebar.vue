@@ -111,7 +111,7 @@ nav {
   width: 100%;
   border: 0;
   background: transparent;
-  color: #b8c9d7;
+  color: $nas_sidebar_muted;
   padding: 12px;
   text-align: left;
   border-radius: 10px;
@@ -119,8 +119,8 @@ nav {
 
 .nav_item:hover,
 .nav_item.active {
-  background: #29465b;
-  color: white;
+  background: var(--nas-hover);
+  color: $nas_sidebar_foreground;
 }
 
 .nav_item.active {
@@ -130,7 +130,7 @@ nav {
 .sidebar_footer {
   margin-top: auto;
   padding: 18px 12px 0;
-  color: #91aabd;
+  color: $nas_sidebar_muted;
   font-size: 12px;
   line-height: 1.5;
 }
